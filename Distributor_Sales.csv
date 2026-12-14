@@ -1,0 +1,13 @@
+Trace_ID,Account_Name,Distributor_Name,Order_Date,Product_Category,Indirect_Sales_USD
+TRC-9001,Summit Builders,84 Lumber Wholesale,2026-04-20,Plywood,35000
+TRC-9002,Blue Ridge Framing,Builders FirstSource,2026-07-08,Framing Lumber,42000
+TRC-9003,Apex Commercial Construction,BMC Stock Holdings,2026-05-19,Engineered Wood,55000
+TRC-9004,Carolina Timber & Supply,84 Lumber Wholesale,2026-09-21,Plywood,48000
+TRC-9005,Ironwood Developers,Builders FirstSource,2026-08-11,Framing Lumber,65000
+TRC-9006,Heartland Homebuilders,US LBM,2026-09-03,Engineered Wood,44000
+TRC-9007,Piedmont Truss & Beam,84 Lumber Wholesale,2026-08-29,Framing Lumber,29000
+TRC-9008,Cascade Woodworks,US LBM,2026-10-12,Engineered Wood,51000
+TRC-9009,Vanguard Construction,BMC Stock Holdings,2026-07-27,Plywood,40000
+TRC-9010,Redwood Structural Group,Builders FirstSource,2026-10-30,Engineered Wood,38000
+TRC-9011,Blue Ridge Framing,84 Lumber Wholesale,2026-11-15,Engineered Wood,25000
+TRC-9012,Summit Builders,BMC Stock Holdings,2026-11-22,Framing Lumber,20000

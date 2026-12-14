@@ -1,0 +1,16 @@
+Order_ID,Contract_ID,Account_Name,Order_Date,Product_Category,Direct_Sales_USD
+ORD-5001,CNT-101,Summit Builders LLC,2026-02-15,Framing Lumber,65000
+ORD-5002,CNT-101,Summit Builders LLC,2026-06-10,Engineered Wood,72000
+ORD-5003,CNT-102,Blue Ridge Framing,2026-04-12,Plywood,45000
+ORD-5004,CNT-103,Apex Commercial Construction,2026-03-22,Framing Lumber,140000
+ORD-5005,CNT-103,Apex Commercial Construction,2026-08-19,Engineered Wood,115000
+ORD-5006,CNT-104,Carolina Timber & Supply,2026-07-14,Framing Lumber,55000
+ORD-5007,CNT-105,Ironwood Developers,2026-05-03,Plywood,180000
+ORD-5008,CNT-106,Heartland Homebuilders,2026-06-25,Framing Lumber,85000
+ORD-5009,,Piedmont Truss & Beam,2026-05-18,Engineered Wood,38000
+ORD-5010,CNT-108,Cascade Woodworks,08/14/2026,Plywood,62000
+ORD-5011,CNT-109,Vanguard Construction,2026-04-30,Framing Lumber,110000
+ORD-5012,CNT-109,Vanguard Construction,2026-09-12,Engineered Wood,95000
+ORD-5013,CNT-110,Redwood Structural Group,2026-08-05,Framing Lumber,90000
+ORD-5014,CNT-103,Apex Commercial Construction,2026-11-02,Plywood,60000
+ORD-5015,CNT-101,Summit Builders LLC,2026-10-15,Framing Lumber,48000

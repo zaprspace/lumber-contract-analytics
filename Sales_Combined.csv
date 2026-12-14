@@ -1,0 +1,28 @@
+Transaction ID,Original Contract ID,Assigned Contract ID,Suggested Contract ID,Sales Account Name,Order Date,Product Category,Sales USD,Channel,Distributor Name,Assignment Status
+ORD-5001,CNT-101,CNT-101,CNT-101,Summit Builders LLC,2026-02-15,Framing Lumber,65000,Direct,,Recorded ID verified
+ORD-5002,CNT-101,CNT-101,CNT-101,Summit Builders LLC,2026-06-10,Engineered Wood,72000,Direct,,Recorded ID verified
+ORD-5003,CNT-102,CNT-102,CNT-102,Blue Ridge Framing,2026-04-12,Plywood,45000,Direct,,Recorded ID verified
+ORD-5004,CNT-103,CNT-103,CNT-103,Apex Commercial Construction,2026-03-22,Framing Lumber,140000,Direct,,Recorded ID verified
+ORD-5005,CNT-103,CNT-103,CNT-103,Apex Commercial Construction,2026-08-19,Engineered Wood,115000,Direct,,Recorded ID verified
+ORD-5006,CNT-104,CNT-104,CNT-104,Carolina Timber & Supply,2026-07-14,Framing Lumber,55000,Direct,,Recorded ID verified
+ORD-5007,CNT-105,CNT-105,CNT-105,Ironwood Developers,2026-05-03,Plywood,180000,Direct,,Recorded ID verified
+ORD-5008,CNT-106,CNT-106,CNT-106,Heartland Homebuilders,2026-06-25,Framing Lumber,85000,Direct,,Recorded ID verified
+ORD-5009,,,CNT-107,Piedmont Truss & Beam,2026-05-18,Engineered Wood,38000,Direct,,Missing or invalid ID - review
+ORD-5010,CNT-108,CNT-108,CNT-108,Cascade Woodworks,2026-08-14,Plywood,62000,Direct,,Recorded ID verified
+ORD-5011,CNT-109,CNT-109,CNT-109,Vanguard Construction,2026-04-30,Framing Lumber,110000,Direct,,Recorded ID verified
+ORD-5012,CNT-109,CNT-109,CNT-109,Vanguard Construction,2026-09-12,Engineered Wood,95000,Direct,,Recorded ID verified
+ORD-5013,CNT-110,CNT-110,CNT-110,Redwood Structural Group,2026-08-05,Framing Lumber,90000,Direct,,Recorded ID verified
+ORD-5014,CNT-103,CNT-103,CNT-103,Apex Commercial Construction,2026-11-02,Plywood,60000,Direct,,Recorded ID verified
+ORD-5015,CNT-101,CNT-101,CNT-101,Summit Builders LLC,2026-10-15,Framing Lumber,48000,Direct,,Recorded ID verified
+TRC-9001,,CNT-101,CNT-101,Summit Builders,2026-04-20,Plywood,35000,Distributor,84 Lumber Wholesale,Inferred from account and date
+TRC-9002,,CNT-102,CNT-102,Blue Ridge Framing,2026-07-08,Framing Lumber,42000,Distributor,Builders FirstSource,Inferred from account and date
+TRC-9003,,CNT-103,CNT-103,Apex Commercial Construction,2026-05-19,Engineered Wood,55000,Distributor,BMC Stock Holdings,Inferred from account and date
+TRC-9004,,CNT-104,CNT-104,Carolina Timber & Supply,2026-09-21,Plywood,48000,Distributor,84 Lumber Wholesale,Inferred from account and date
+TRC-9005,,CNT-105,CNT-105,Ironwood Developers,2026-08-11,Framing Lumber,65000,Distributor,Builders FirstSource,Inferred from account and date
+TRC-9006,,CNT-106,CNT-106,Heartland Homebuilders,2026-09-03,Engineered Wood,44000,Distributor,US LBM,Inferred from account and date
+TRC-9007,,CNT-107,CNT-107,Piedmont Truss & Beam,2026-08-29,Framing Lumber,29000,Distributor,84 Lumber Wholesale,Inferred from account and date
+TRC-9008,,CNT-108,CNT-108,Cascade Woodworks,2026-10-12,Engineered Wood,51000,Distributor,US LBM,Inferred from account and date
+TRC-9009,,CNT-109,CNT-109,Vanguard Construction,2026-07-27,Plywood,40000,Distributor,BMC Stock Holdings,Inferred from account and date
+TRC-9010,,CNT-110,CNT-110,Redwood Structural Group,2026-10-30,Engineered Wood,38000,Distributor,Builders FirstSource,Inferred from account and date
+TRC-9011,,CNT-102,CNT-102,Blue Ridge Framing,2026-11-15,Engineered Wood,25000,Distributor,84 Lumber Wholesale,Inferred from account and date
+TRC-9012,,CNT-101,CNT-101,Summit Builders,2026-11-22,Framing Lumber,20000,Distributor,BMC Stock Holdings,Inferred from account and date
